@@ -1,0 +1,11 @@
+# GitHub Actions builds one .uf2 file per entry below.
+# Left half = central (talks to your computer). Right half = peripheral.
+---
+include:
+  - board: nice_nano_v2
+    shield: corne_left nice_oled
+  - board: nice_nano_v2
+    shield: corne_right nice_oled
+  # Flash this on both halves only when pairing goes wrong
+  - board: nice_nano_v2
+    shield: settings_reset

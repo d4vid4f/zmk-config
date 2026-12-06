@@ -1,0 +1,18 @@
+manifest:
+  remotes:
+    - name: zmkfirmware
+      url-base: https://github.com/zmkfirmware
+    - name: mctechnology17
+      url-base: https://github.com/mctechnology17
+  projects:
+    # ZMK pinned to the v0.3 release so updates never break your build
+    - name: zmk
+      remote: zmkfirmware
+      revision: v0.3
+      import: app/west.yml
+    # nice!oled module: animated widgets for 128x32 OLEDs
+    - name: zmk-nice-oled
+      remote: mctechnology17
+      revision: zmk-v0.3
+  self:
+    path: config
